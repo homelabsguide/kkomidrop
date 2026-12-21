@@ -1,4 +1,4 @@
-<img src="kkomi.png" width="150" alt="꼬미">
+<img src="icon.png" width="150" alt="꼬미드랍 아이콘">
 
 # 꼬미드랍
 
