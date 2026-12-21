@@ -213,10 +213,10 @@ figure svg .a6-sign,figure svg .a6-bar{transform-box:fill-box;transform-origin:c
 .a6-lbl-before{animation:a6LblB 5.0s ease-in-out infinite}
 .a6-lbl-after{animation:a6LblA 5.0s ease-in-out infinite}
 @keyframes a6Sign{
-  0%,14%{transform:translateY(42px)}
+  0%,14%{transform:translateY(46px)}
   20%{transform:translateY(-3px)}
   24%,88%{transform:translateY(0)}
-  94%,100%{transform:translateY(42px)}
+  94%,100%{transform:translateY(46px)}
 }
 @keyframes a6Wipe{
   0%,22%{clip-path:inset(0 100% 0 0)}
@@ -229,8 +229,8 @@ figure svg .a6-sign,figure svg .a6-bar{transform-box:fill-box;transform-origin:c
   52%{transform:translateX(246px);opacity:1}
   56%,100%{transform:translateX(246px);opacity:0}
 }
-@keyframes a6LblB{0%,36%{opacity:1}44%,88%{opacity:0}94%,100%{opacity:1}}
-@keyframes a6LblA{0%,36%{opacity:0}44%,88%{opacity:1}94%,100%{opacity:0}}
+@keyframes a6LblB{0%,22%{opacity:1}23%,93%{opacity:0}94%,100%{opacity:1}}
+@keyframes a6LblA{0%,23%{opacity:0}24%,92%{opacity:1}93%,100%{opacity:0}}
 
 @media(prefers-reduced-motion:reduce){
   figure svg *{animation:none!important}
