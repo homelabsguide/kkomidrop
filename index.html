@@ -15,7 +15,8 @@ ol li:before{content:counter(n);position:absolute;left:0;top:1px;width:28px;heig
 .sub{display:block;color:#6b564a;font-size:15.5px}.open>.sub{margin-top:18px}.k{font-weight:700;background:#dbe8f5;color:#1f4870;border-radius:5px;padding:1px 7px}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:34px 24px;margin-top:20px}figure svg{display:block;width:100%;background:#f6eee5;border-radius:16px;font-family:inherit}h3{font-size:19px;font-weight:800;margin-top:14px}figcaption p{font-size:16px;margin-top:3px}small{display:block;font-size:14.5px;color:#6b564a;margin-top:4px}
 ul{padding-left:20px}ul li{margin-top:6px}ul li::marker{color:#6f9dcc}code{font-family:ui-monospace,Menlo,monospace;font-size:14px;overflow-wrap:anywhere}a{color:#22568b}
-@media(max-width:560px){main{padding-top:32px}.top{gap:16px}.top img{width:104px;margin:-10px}h1{font-size:33px}.top p{font-size:17px}.get{display:block;text-align:center}.open{padding:22px 18px}.cards{grid-template-columns:1fr;gap:28px}}
+.pet{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.pet img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:16px}
+@media(max-width:560px){main{padding-top:32px}.top{gap:16px}.top img{width:104px;margin:-10px}h1{font-size:33px}.top p{font-size:17px}.get{display:block;text-align:center}.open{padding:22px 18px}.cards{grid-template-columns:1fr;gap:28px}.pet{grid-template-columns:1fr 1fr}.pet img:first-child{grid-column:1/-1}}
 /*anim-start*/
 /* ── 미니 애니메이션 카드 (순수 CSS, prefers-reduced-motion 지원) ── */
 figure svg .a1-drag,figure svg .a1-cat,figure svg .a1-out,figure svg .a2-drag,figure svg .a2-cat,
@@ -276,4 +277,6 @@ figure svg .a6-sign,figure svg .a6-bar{transform-box:fill-box;transform-origin:c
 <li>지우려면 앱을 종료하고 휴지통에 넣어요. 모델 폴더: <code>~/Library/Application Support/KkomiDrop</code></li>
 <li>이 설명은 <a href="https://github.com/homelabsguide/kkomidrop/releases/latest/download/KkomiDrop-guide.pdf">PDF 안내문</a>으로도 받을 수 있어요.</li>
 </ul></section>
+<section><h2>진짜 꼬미를 소개해요</h2><p style="text-wrap:balance">꼬미드랍의 모델이에요. 실제로는 배경을 못 지워요.</p>
+<div class="pet"><img src="art/kkomi-roll.webp" width="852" height="852" loading="lazy" alt="바닥에 누워 배를 보이는 꼬미"><img src="art/kkomi-face.webp" width="960" height="960" loading="lazy" alt="정면을 바라보는 파란 눈의 고양이 꼬미"><img src="art/kkomi-sit.webp" width="720" height="720" loading="lazy" alt="앉아서 뒤돌아보는 꼬미"></div></section>
 </main></body></html>
